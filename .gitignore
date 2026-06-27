@@ -1,0 +1,42 @@
+# Dependency directories
+node_modules/
+**/node_modules/
+
+# Production/Build outputs
+dist/
+**/dist/
+
+# Environment variables and secrets
+.env
+.env*.local
+
+# Database files
+database.sqlite
+database.sqlite-journal
+database.sqlite-shm
+database.sqlite-wal
+
+# Local storage uploads
+backend/uploads/*
+!backend/uploads/.gitkeep
+worker/temp_img_*
+
+# Python caches and local virtual environments
+__pycache__/
+**/__pycache__/
+*.pyc
+.venv/
+venv/
+env/
+.env/
+
+# IDE files
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+.DS_Store
+Thumbs.db

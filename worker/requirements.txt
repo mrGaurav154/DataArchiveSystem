@@ -1,0 +1,9 @@
+pypdf
+pdfplumber
+pytesseract
+Pillow
+boto3
+psycopg2-binary
+python-dotenv
+google-genai
+requests

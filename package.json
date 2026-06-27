@@ -1,0 +1,16 @@
+{
+  "name": "dataarchive-root",
+  "version": "1.0.0",
+  "description": "Document Indexing & Search System",
+  "private": true,
+  "scripts": {
+    "install:all": "npm install && npm install --prefix backend && npm install --prefix frontend",
+    "dev:backend": "npm run dev --prefix backend",
+    "dev:frontend": "npm run dev --prefix frontend",
+    "dev:worker": "cd worker && py -u processor.py",
+    "dev": "concurrently -n backend,frontend,worker -c blue,green,magenta npm:dev:backend npm:dev:frontend npm:dev:worker"
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  }
+}
